@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ак кеме — Чыңгыз Айтматов</title>
+  <meta name="description" content="Чыңгыз Айтматовдун «Ак кеме» повестине арналган сайт">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Кыргыз оюу-чиймелери: кочкор мүйүз жана түндүк -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="kochkor" viewBox="0 0 100 52">
+        <path d="M50 50V26M50 26C50 12 64 4 76 9c11 5 10 21-1 21-8 0-9-10-2-10M50 26C50 12 36 4 24 9 13 14 14 30 25 30c8 0 9-10 2-10M50 40c6-3 14-3 18 3M50 40c-6-3-14-3-18 3"
+              fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="50" cy="8" r="3" fill="currentColor"/>
+      </symbol>
+      <symbol id="kochkor-band" viewBox="0 0 240 40">
+        <path d="M0 20h20M220 20h20M120 34V20M120 20c0-10 10-15 19-12 8 3 7 15-1 15-6 0-6-7-1-7M120 20c0-10-10-15-19-12-8 3-7 15 1 15 6 0 6-7 1-7M52 20h44M144 20h44M30 20c0-6 5-9 10-7s3 9-1 8M210 20c0-6-5-9-10-7s-3 9 1 8"
+              fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M112 6l8-6 8 6M100 20l-4-4M140 20l4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="tunduk" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="3"/>
+        <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <path d="M36 13Q50 50 36 87M50 12V88M64 13Q50 50 64 87"/>
+          <path d="M13 36Q50 50 87 36M12 50H88M13 64Q50 50 87 64"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Жүктөө -->
+  <div class="loader" aria-hidden="true">
+    <svg viewBox="0 0 120 40" class="loader-ship"><path d="M8 26 H112 L104 36 H18 Z M26 26 V16 H92 V26 M42 16 V8 H76 V16 M56 8 L58 0 H66 L68 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <span>Ак кеме</span>
+  </div>
+
+  <!-- Меню -->
+  <header class="site-header">
+    <a href="#home" class="logo" data-nav>
+      <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 15 H38 L34 21 H7 Z M9 15 V10 H31 V15 M15 10 V6 H26 V10 M19 6 L20 2 H23 L24 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span>Ак кеме</span>
+    </a>
+    <nav class="menu">
+      <a href="#home" data-nav>Башкы бет</a>
+      <a href="#work" data-nav>Чыгарма</a>
+      <a href="#characters" data-nav>Каармандар</a>
+      <a href="#author" data-nav>Автор</a>
+    </nav>
+    <button class="burger" aria-label="Меню"><span></span><span></span></button>
+  </header>
+
+  <!-- Слайд-навигация -->
+  <div class="slider-ui">
+    <button class="slide-prev" aria-label="Мурунку бет">
+      <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <div class="slide-meta">
+      <span class="slide-counter"><b>01</b> / 04</span>
+      <nav class="dots" aria-label="Бөлүмдөр">
+        <a href="#home" data-nav title="Башкы бет"></a>
+        <a href="#work" data-nav title="Чыгарма"></a>
+        <a href="#characters" data-nav title="Каармандар"></a>
+        <a href="#author" data-nav title="Автор"></a>
+      </nav>
+      <span class="slide-progress"><i></i></span>
+    </div>
+    <button class="slide-next" aria-label="Кийинки бет">
+      <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <main>
+
+    <!-- ============ 1. БАШКЫ БЕТ ============ -->
+    <section id="home" class="hero">
+      <div class="scene">
+        <div class="layer sky" data-speed=".62"><div class="sun"></div></div>
+        <svg class="layer" id="h-clouds" data-speed=".56" data-mx="-6" data-drift="1" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-far"    data-speed=".48" data-mx="-10" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-mid"    data-speed=".38" data-mx="-16" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-hills"  data-speed=".28" data-mx="-22" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-lake"   data-speed=".2"  data-mx="-26" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-lakefx" data-speed=".2"  data-mx="-26" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="h-shore"  data-speed=".12" data-mx="-34" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <div class="layer boy-wrap" data-speed=".06" data-mx="-44">
+          <img class="hero-boy" src="img/Мальчик.png" alt="Ак кеменин башкы каарманы — дүрбү кармаган бала">
+        </div>
+        <svg class="layer" id="h-front"  data-speed="0"   data-mx="-60" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <canvas id="hero-particles" class="layer"></canvas>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Чыңгыз Айтматов · 1970</p>
+        <h1 class="hero-title"><span>Ак</span> <span>кеме</span></h1>
+        <p class="hero-sub"><svg class="orn-inline"><use href="#kochkor"/></svg> Жомоктон кийин</p>
+        <p class="hero-text">Ысык-Көлдүн жээгиндеги тоолордо жашаган жети жашар баланын кыялы,
+          чоң атасынан уккан байыркы жомогу жана көгүлтүр көлдө сүзүп бараткан ак кеме жөнүндө
+          кайгылуу, бирок жарык окуя.</p>
+        <a href="#work" class="btn">Окуяга саякат <span aria-hidden="true">→</span></a>
+      </div>
+
+      <a href="#work" class="scroll-hint"><span>Кийинки бет</span><i></i></a>
+    </section>
+
+    <!-- ============ 2. ЧЫГАРМА ============ -->
+    <section id="work" class="work">
+      <div class="scene">
+        <svg class="layer" id="w-clouds" data-speed=".4" data-mx="-6" data-drift="1.4" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="w-ship" data-speed=".3" data-mx="-12" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="w-far"  data-speed=".22" data-mx="-14" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="w-near" data-speed=".1" data-mx="-24" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+      </div>
+
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="kicker"><b>02</b> Чыгарма жөнүндө</span>
+          <h2>Ак кемеге жеткен кыял</h2>
+          <svg class="orn-divider"><use href="#kochkor-band"/></svg>
+          <p class="lead">«Ак кеме» — Чыңгыз Айтматовдун 1970-жылы жарык көргөн повести. Чыгарма бала
+            жүрөгүнүн тазалыгын, адамгерчилик менен ыймансыздыктын кагылышын жана ата-бабалардын
+            эс-тутумун урпактарга өткөрүү маселесин козгойт.</p>
+        </div>
+
+        <div class="cards three">
+          <article class="card reveal">
+            <svg class="card-orn"><use href="#kochkor"/></svg><div class="card-num">I</div>
+            <h3>Сюжет</h3>
+            <p>Ата-энесиз калган бала тоо арасындагы Сан-Таш токой кордонунда чоң атасы Момун чал
+              менен жашайт. Анын достору — дүрбүсү, өзү ат койгон таштар жана
+              Ысык-Көлдө алыстан көрүнгөн ак кеме. Бала атасы ошол кемеде матрос деп ишенет да,
+              балык болуп ага сүзүп барууну кыялданат.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-orn"><use href="#kochkor"/></svg><div class="card-num">II</div>
+            <h3>Мүйүздүү Бугу-Эне</h3>
+            <p>Момун чал небересине бугу уруусунун башаты тууралуу жомок айтып берет: душмандан
+              кырылган элдин акыркы эки баласын Мүйүздүү Бугу-Эне сактап калып, Ысык-Көлдүн
+              жээгине алып келген. Ошондон бери бугу — уруунун ыйык энеси. Бала бул жомокко бүт
+              жүрөгү менен ишенет.</p>
+          </article>
+          <article class="card reveal">
+            <svg class="card-orn"><use href="#kochkor"/></svg><div class="card-num">III</div>
+            <h3>Финал жана негизги ой</h3>
+            <p>Тоого кайрадан маралдар келгенде, таш боор Орозкул Момун чалды ыйык Бугу-Энени
+              атууга мажбурлайт. Ишенимин тепселгенин көргөн бала мыкаачылык менен келише албайт —
+              ал балык болуп ак кемеге сүзүп кетет. Айтматов ак ниеттүүлүк эч качан жеңилбей
+              турганын бала аркылуу айтат.</p>
+          </article>
+        </div>
+
+        <div class="events reveal">
+          <h4 class="events-title">Маанилүү окуялар <span>— басып окуңуз</span></h4>
+          <ol class="events-line" role="tablist">
+            <li><button role="tab" aria-selected="true" data-text="Кордонго автодүкөн келет. Момун чал небересине мектепке барарда керек болот деп портфель сатып берет — бала аны эч кимге бербей, таштарга көрсөтүп сыймыктанат.">Портфель</button></li>
+            <li><button role="tab" data-text="Бала дүрбүсү менен Ысык-Көлдү карап, алыстан ак кемени издейт. Ал атасы ошол кемеде матрос деп ишенет жана балык болуп ага сүзүп барууну кыялданат.">Ак кеме</button></li>
+            <li><button role="tab" data-text="Момун чал небересине Мүйүздүү Бугу-Эне жомогун айтат: эне-маралдын кырылып калган элдин акыркы эки баласын сактап, Ысык-Көлгө алып келгени жөнүндө.">Жомок</button></li>
+            <li><button role="tab" data-text="Көп жылдан кийин тоого кайрадан маралдар келет. Бала аларды көрүп, Мүйүздүү Бугу-Эне кайтып келди, эми таежеси Бекейге бала берет деп кубанат.">Маралдар</button></li>
+            <li><button role="tab" data-text="Орозкулдун кысымы менен Момун чал өз ишениминен кечип, маралды атат. Кордондо эт желип, ыйык эненин мүйүзү кордолот.">Чыккынчылык</button></li>
+            <li><button role="tab" data-text="Мыкаачылыкты көргөн бала адамдар менен бирге кала албайт. Ал балык болуп, дарыя менен ак кемеге сүзүп кетет. Повесть ак ниеттин жеңилбестиги тууралуу ой менен аяктайт.">Финал</button></li>
+          </ol>
+          <p class="events-text" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. КААРМАНДАР ============ -->
+    <section id="characters" class="chars">
+      <div class="scene">
+        <div class="layer night" data-speed=".5"><div class="moon"></div></div>
+        <canvas id="deer-canvas" class="layer"></canvas>
+        <svg class="layer" id="c-far"  data-speed=".25" data-mx="-14" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="c-near" data-speed=".08" data-mx="-30" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+      </div>
+
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="kicker"><b>03</b> Каармандар</span>
+          <h2>Тоо арасындагы адамдар</h2>
+          <svg class="orn-divider"><use href="#kochkor-band"/></svg>
+          <p class="lead">Повесттеги ар бир каарман — адамдын жан дүйнөсүнүн бир кыры: ак ниет менен
+            таш боордук, ишеним менен коркуу.</p>
+        </div>
+
+        <div class="chars-grid">
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><circle cx="7" cy="16" r="4"/><circle cx="17" cy="16" r="4"/><path d="M4.5 13 7 5h3v8M19.5 13 17 5h-3v8M10 10h4"/></svg>
+            <div>
+              <span class="tag">Башкы каарман</span>
+              <h3>Бала</h3>
+              <p>Аты аталбаган жети жашар бала. Ак көңүл, кыялкеч, таштар жана дүрбүсү менен сүйлөшөт. Чыгарманын жүрөгү — тазалыктын жана ак ниеттин символу.</p>
+            </div>
+          </article>
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M4 19 8 5.5Q12 3 16 5.5L20 19ZM3 19h18M7.5 14.5l2.5-2 2 1.5 2-1.5 2.5 2"/></svg>
+            <div>
+              <span class="tag">Чоң ата</span>
+              <h3>Момун чал</h3>
+              <p>Жоош, эмгекчил, эл «Тынымсыз Момун» деп атаган карыя. Небересине ата-бабалардын жомогун айтып, анын жүрөгүнө ишеним урук сээп өстүрөт.</p>
+            </div>
+          </article>
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M5 21 15.5 7M13 4.5c4-.5 6.5 1.5 7 5.5l-5.5-1.2Z"/></svg>
+            <div>
+              <span class="tag">Кордондун башчысы</span>
+              <h3>Орозкул</h3>
+              <p>Бекейдин күйөөсү. Мансапкор, таш боор, ичкиликке берилген киши. Баласыздыгынын ачуусун айланасындагылардан алат — ыймансыздыктын образы.</p>
+            </div>
+          </article>
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M12 3C8.5 8.5 6 11.8 6 15a6 6 0 0 0 12 0c0-3.2-2.5-6.5-6-12Z"/></svg>
+            <div>
+              <span class="tag">Таеже</span>
+              <h3>Бекей</h3>
+              <p>Момун чалдын кызы, баланын таежеси. Бала көрбөгөнү үчүн күйөөсүнөн дайыма кордук көрүп, бактысыз тагдырга моюн сунган аял.</p>
+            </div>
+          </article>
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.3 6L12 16.4l-5.4 3 1.3-6-4.5-4.1 6-.7Z"/></svg>
+            <div>
+              <span class="tag">Жаш жоокер</span>
+              <h3>Кулубек</h3>
+              <p>Кордонго аскер машинасы менен келген жаш жоокер. Бала «атам ушундай болсо экен» деп кыялданган ак ниеттүү, кайраттуу жигит.</p>
+            </div>
+          </article>
+          <article class="char reveal">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M12 21v-6M12 15c-3-2-4-5-4-9M8 9.5 5 7.5M8 6.5 6.5 3M12 15c3-2 4-5 4-9M16 9.5l3-2M16 6.5 17.5 3"/></svg>
+            <div>
+              <span class="tag">Жомоктогу образ</span>
+              <h3>Мүйүздүү Бугу-Эне</h3>
+              <p>Уруунун ыйык энеси. Табияттын, эненин мээриминин жана муундар ортосундагы үзүлгүс байланыштын символу.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <p class="deer-caption">Мүйүздүү Бугу-Эне</p>
+    </section>
+
+    <!-- ============ 4. АВТОР ============ -->
+    <section id="author" class="author">
+      <div class="scene">
+        <svg class="layer" id="a-clouds"  data-speed=".4"  data-mx="-6" data-drift=".8" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="a-far"     data-speed=".25" data-mx="-14" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+        <svg class="layer" id="a-poplars" data-speed=".08" data-mx="-26" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"></svg>
+      </div>
+
+      <div class="container author-grid">
+        <div class="author-main reveal">
+          <span class="kicker"><b>04</b> Автор жөнүндө</span>
+          <div class="medallion" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs>
+                <path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/>
+              </defs>
+              <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width=".8"/>
+              <circle cx="100" cy="100" r="64" fill="none" stroke="currentColor" stroke-width=".8"/>
+              <text font-size="11" letter-spacing="5" fill="currentColor"><textPath href="#ring">ЧЫҢГЫЗ АЙТМАТОВ · 1928 — 2008 · КЫРГЫЗ ЖАЗУУЧУСУ ·</textPath></text>
+              <use href="#tunduk" x="58" y="58" width="84" height="84"/>
+            </svg>
+          </div>
+          <h2>Чыңгыз Айтматов</h2>
+          <p class="years">1928 — 2008</p>
+          <svg class="orn-divider"><use href="#kochkor-band"/></svg>
+          <p>Кыргыз элинин улуу жазуучусу, ойчул жана коомдук ишмер. 1928-жылы 12-декабрда
+            Талас өрөөнүндөгү Шекер айылында туулган. Чыгармалары дүйнөнүн 150дөн ашык тилине
+            которулуп, кыргыз адабиятын дүйнөлүк деңгээлге алып чыккан.</p>
+          <p>Анын каармандары — жөнөкөй адамдар: койчулар, мугалимдер, айдоочулар, балдар.
+            Айтматов алардын тагдыры аркылуу ар-намыс, сүйүү, эс-тутум жана жоопкерчилик тууралуу
+            түбөлүк суроолорду козгойт.</p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li><b>1928</b><span>Талас өрөөнүндөгү Шекер айылында туулган</span></li>
+          <li><b>1953</b><span>Кыргыз айыл чарба институтун бүтүргөн</span></li>
+          <li><b>1958</b><span>«Жамийла» повести жарык көргөн</span></li>
+          <li><b>1963</b><span>«Тоолор жана талаалар повесттери» үчүн Лениндик сыйлык</span></li>
+          <li><b>1966</b><span>«Гүлсарат» повести</span></li>
+          <li class="hl"><b>1970</b><span>«Ак кеме» повести</span></li>
+          <li><b>1980</b><span>«Кылым карытар бир күн» романы</span></li>
+          <li><b>2008</b><span>Дүйнөдөн кайтып, «Ата-Бейит» комплексине коюлган</span></li>
+        </ol>
+      </div>
+
+      <footer class="footer">
+        <svg viewBox="0 0 64 24" class="orn" aria-hidden="true"><path d="M32 22V12M32 12c0-6-5-9-10-7s-5 9 0 9 4-5 1-5M32 12c0-6 5-9 10-7s5 9 0 9-4-5-1-5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <p>«Ак кеме» · Чыңгыз Айтматовдун чыгармасына арналат · 2026</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/scenery.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/three-scenes.js"></script>
+</body>
+</html>
